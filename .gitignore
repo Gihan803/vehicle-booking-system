@@ -7,8 +7,6 @@ dist-ssr/
 build/
 
 # Environment Variables
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -20,7 +18,6 @@ yarn-error.log*
 *.log
 
 # Editor/System
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
@@ -28,3 +25,4 @@ Thumbs.db
 # Project Specific
 server/uploads/*
 !server/uploads/.gitkeep
+config.bat
